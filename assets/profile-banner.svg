@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="Masoome Abouie Mehrizi">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#10b981"/></linearGradient></defs>
+<rect width="1200" height="260" rx="18" fill="#071120"/>
+<path d="M1050 40L1130 72V132C1130 184 1094 214 1050 230C1006 214 970 184 970 132V72Z" fill="url(#g)" opacity="0.2" stroke="url(#g)" stroke-width="4"/>
+<text x="1050" y="146" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800" fill="#f8fafc">MA</text>
+<text x="60" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="800" fill="#f8fafc">Masoome Abouie Mehrizi</text>
+<text x="60" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#38bdf8">Computer Science Researcher</text>
+<text x="60" y="184" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#94a3b8">Privacy-Preserving Medical AI  •  AI Security  •  Medical Computer Vision</text>
+<text x="60" y="218" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#94a3b8">Islamic Azad University, Central Tehran Branch  •  ORCID 0009-0004-6214-1332</text>
+</svg>
